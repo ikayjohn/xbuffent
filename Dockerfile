@@ -1,13 +1,3 @@
-FROM node:22-bookworm-slim AS assets
-
-WORKDIR /app
-
-COPY package.json ./
-RUN npm install --ignore-scripts
-
-COPY . .
-RUN npm run build
-
 FROM dunglas/frankenphp:1-php8.4-bookworm AS base
 
 RUN cp "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
@@ -29,7 +19,6 @@ RUN composer install \
     --prefer-dist
 
 COPY . .
-COPY --from=assets /app/public/build /app/public/build
 
 RUN mkdir -p \
         storage/framework/cache \
