@@ -34,7 +34,7 @@ class PageController extends Controller
 
     public function portfolio(): View
     {
-        return $this->page('Portfolio', 'Selected work', 'Verified projects and moments from XBUFF Entertainment.', 'The gallery will appear when owner-provided, rights-cleared project media and credits are available.');
+        return $this->page('Portfolio', 'Selected work', 'Verified projects and moments from XBUFF Entertainment.', 'We’ll add the gallery once XBUFF’s project photos and videos are cleared for use and credited.');
     }
 
     public function contact(): View

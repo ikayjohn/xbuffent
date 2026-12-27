@@ -33,7 +33,7 @@
                     </a>
                     <h3>{{ $video['title'] }}</h3>
                     <p>Official music video</p>
-                    <a class="music-video-link" href="https://www.youtube.com/watch?v={{ $video['id'] }}" target="_blank" rel="noopener noreferrer">Watch on YouTube <span aria-hidden="true">↗</span></a>
+                    <a class="music-video-link" href="https://www.youtube.com/watch?v={{ $video['id'] }}" target="_blank" rel="noopener noreferrer">Watch on YouTube <span aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
                 </article>
             @endforeach
         </div>

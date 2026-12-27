@@ -9,6 +9,6 @@
             <p class="inner-hero__intro">{{ $intro }}</p>
         </div>
         <div class="draft-note"><span class="draft-note__icon" aria-hidden="true">✳</span><p>{{ $note }}</p></div>
-        <a class="text-link text-link--dark" href="{{ route('home') }}">Back to home <span aria-hidden="true">↗</span></a>
+        <a class="text-link text-link--dark" href="{{ route('home') }}">Back to home <span aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
     </section>
 @endsection

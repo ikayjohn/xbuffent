@@ -11,6 +11,8 @@ a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outlin
 .site-header{height:112px;padding:0 5.5vw;display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:var(--white);position:relative;z-index:5}
 .wordmark{width:148px;display:block;line-height:0}
 .brand-logo{display:block;width:100%;height:auto}
+.arrow-icon{display:inline-block;width:1.05em;height:1.05em;overflow:visible;vertical-align:-.18em}
+.arrow-icon path{fill:none;stroke:currentColor;stroke-width:4;stroke-linecap:square;stroke-linejoin:miter}
 .primary-nav{display:flex;align-items:center;gap:clamp(20px,3vw,50px)}
 .primary-nav a,.header-cta{font-size:16px;font-weight:600;letter-spacing:.1px;transition:color .2s ease}
 .primary-nav a{color:#c7c7c2}.primary-nav a:hover,.header-cta:hover{color:var(--yellow)}

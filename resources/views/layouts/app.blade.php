@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#080808">
     <meta name="description" content="XBUFF Entertainment connects culture, creativity and unforgettable experiences across borders.">
     <title>@yield('title', 'XBUFF Entertainment - Culture Beyond Entertainment')</title>
-    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=20261221-7">
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=20261227-6">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -20,7 +20,7 @@
             <a href="{{ route('events-lifestyle') }}">Events &amp; lifestyle</a>
             <a href="{{ route('portfolio') }}">Portfolio</a>
         </nav>
-        <a class="header-cta" href="{{ route('contact') }}">Start a conversation <span aria-hidden="true">↗</span></a>
+        <a class="header-cta" href="{{ route('contact') }}">Start a conversation <span aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-navigation" aria-label="Open navigation">
             <span></span><span></span>
         </button>

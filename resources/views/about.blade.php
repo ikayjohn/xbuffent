@@ -42,9 +42,9 @@
                 <h2 id="about-contact-title">Let’s make<br><span>something happen.</span></h2>
             </div>
             <div class="about-contact__details">
-                <a href="tel:+9745536208"><span>Phone</span>+974 5536 6208 <b aria-hidden="true">↗</b></a>
-                <a href="https://wa.me/9745536208" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span>Start a conversation <b aria-hidden="true">↗</b></a>
-                <a href="mailto:ritovibes@gmail.com"><span>Email</span>ritovibes@gmail.com <b aria-hidden="true">↗</b></a>
+                <a href="tel:+9745536208"><span>Phone</span>+974 5536 6208 <b aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></b></a>
+                <a href="https://wa.me/9745536208" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span>Start a conversation <b aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></b></a>
+                <a href="mailto:ritovibes@gmail.com"><span>Email</span>ritovibes@gmail.com <b aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></b></a>
                 <div class="about-contact__locations"><span>Connected to</span><p>Doha, Qatar <i>·</i> Lagos, Nigeria</p></div>
             </div>
         </div>
